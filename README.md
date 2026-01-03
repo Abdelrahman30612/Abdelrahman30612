@@ -19,7 +19,7 @@ Full-Stack Developer | Graphic Designer | UI/UX Enthusiast
 
 <h2 id="about">About Me 👨‍💻</h2>
 
-- 🎓 **Education:** 2nd-year Computer Science Student at Menoufia University.
+- 🎓 **Education:** 2nd-year Computer Science Student at EELU University.
 - 🚀 **Development:** Full-Stack Developer specialized in building robust Front-end & Back-end solutions.
 - 🎨 **Design:** Professional Graphic Designer & Founder of **StyleUp** (B&W Minimalist Specialist).
 - 💡 **Goal:** Creating secure, high-performance web applications with top-tier visual aesthetics.
