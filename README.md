@@ -1,114 +1,83 @@
-<h1 align="center">Hi, I'm Abdelrahman Mustafa 👋</h1>
-<h3 align="center">
-Computer Science Student @ Menoufia University (2nd Year) <br/>
-Full-Stack Developer | Graphic Designer | UI/UX Enthusiast
-</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Abdelrahman30612&label=Profile%20Views&color=000000&style=flat" />
-</p>
+# Abdelrahman Mostafa
 
-<p align="center">
-  <a href="#about">About</a> •
-  <a href="#tech">Tech Stack</a> •
-  <a href="#projects">Projects</a> •
-  <a href="#contact">Contact</a>
-</p>
+### Full-Stack Developer · Brand Identity · UI/UX · Content
 
-<hr/>
+*I build complete products — from the first screen a client sees to the dashboard behind it.*
 
-<h2 id="about">About Me 👨‍💻</h2>
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdelrahman--portfolio-0A0E0C?style=for-the-badge&logo=vercel&logoColor=00E07A)](https://abdelrahman-portfolio-liard.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A0E0C?style=for-the-badge&logo=linkedin&logoColor=00E07A)](https://www.linkedin.com/in/abdelrahman-%D9%90mustafa/)
+[![Profile views](https://komarev.com/ghpvc/?username=Abdelrahman30612&label=Profile%20views&color=00E07A&style=flat)](https://github.com/Abdelrahman30612)
 
-- 🎓 **Education:** 2nd-year Computer Science Student at EELU University.
-- 🚀 **Development:** Full-Stack Developer specialized in building robust Front-end & Back-end solutions.
-- 🎨 **Design:** Professional Graphic Designer & Founder of **StyleUp** (B&W Minimalist Specialist).
-- 💡 **Goal:** Creating secure, high-performance web applications with top-tier visual aesthetics.
+</div>
 
-<hr/>
+---
 
-<h2 id="tech">🛠️ Tech Stack</h2>
+## About
 
-<h3>🎨 Graphic Design & Branding</h3>
-<p>
-  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white"/>
-  <img src="https://img.shields.io/badge/UI/UX_Design-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Branding-white?style=for-the-badge&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Minimalist_Design-gray?style=for-the-badge"/>
-</p>
+- 🎓 Third-year Computer Science student at **EELU-Menoufia** (expected 2028), based in Shebin El-Kom, Egypt.
+- 🛠️ Full-stack developer working with **PHP/Laravel, React, Next.js, Node.js/Express, MySQL & MongoDB**.
+- 🎨 Also into brand identity, UI/UX, and content/marketing — so the products I ship look as good as they work.
+- 🚀 Founder of **ROVANO**, a software & media studio in the making. *We build software. We tell stories.*
+- 🏆 Campus Director for **EF Hult Prize — EELU**, founder of the EELU Menoufia Student Branch, and Microsoft Learn Student Ambassadors Alpha.
+- 📚 Trained in front-end development with **Meta**, PHP web development at **ITI**, and full-stack PHP at **NTI × Creativa**.
 
-<h3>🌐 Front-End</h3>
-<p>
-  <img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react"/>
-  <img src="https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572b6?style=for-the-badge&logo=css3"/>
-  <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript"/>
-</p>
+## Featured Work
 
-<h3>💻 Programming Languages & Skills</h3>
-<p>
-  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript" />
-  <img src="https://img.shields.io/badge/C++-00599c?style=for-the-badge&logo=cplusplus" />
-  <img src="https://img.shields.io/badge/Java-ed8b00?style=for-the-badge&logo=openjdk" />
-  <img src="https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap" />
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/OOP-6f42c1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Algorithms-ff6347?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Data_Structures-008080?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Problem_Solving-ff69b4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Operating_Systems-20B2AA?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GUI-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Database-ff8c00?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI-00CED1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ML-4B0082?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DL-FF4500?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Computer_Vision-2E8B57?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Design-F4A460?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ES6-F7DF1E?style=for-the-badge" />
-</p>
+| Project | What it is | Live | Code |
+|---|---|---|---|
+| **شفاء — Shifa** | Clinic appointment platform with patient / doctor / assistant roles, waitlist, notifications, patient files & doctor reports | [Live](https://shifa-clinic-tau.vercel.app) | [Repo](https://github.com/Abdelrahman30612/shifa-clinic) |
+| **YourTrip** | Smart travel platform for Cairo, Giza & Egypt — trip planner, interactive maps, Arabic/English RTL | [Live](https://your-entire-egypt-trip-in-one-place.vercel.app) | [Repo](https://github.com/Abdelrahman30612/Your-Entire-Egypt-Trip-in-One-Place.) |
+| **Volt Store** | Complete e-commerce store — catalog, cart, coupons, checkout, customer accounts & admin dashboard | [Live](https://volt-store-ivory.vercel.app) | [Repo](https://github.com/Abdelrahman30612/volt-store) |
+| **ShipTrack** | Shipping management system — dashboard, charts, alerts, CSV export, printable labels & tracking page | [Live](https://shipping-management-system-navy.vercel.app) | [Repo](https://github.com/Abdelrahman30612/shipping-management-system) |
+| **Portfolio** | My personal portfolio with a private admin dashboard, EN/AR toggle & hardened security | [Live](https://abdelrahman-portfolio-liard.vercel.app) | [Repo](https://github.com/Abdelrahman30612/abdelrahman-portfolio) |
 
-<hr/>
+## Tech Stack
 
-<h2 id="projects">✨ Featured Projects</h2>
+**Front-End**
 
-<ul>
-  <li><b>Abrazeq-DEV</b> – My personal portfolio and development hub.</li>
-  <li><b>POS System</b> – Point of Sale application for sales and inventory management.</li>
-  <li><b>EELU All in One</b> – A comprehensive platform for student resources.</li>
-  <li><b>Study Follow-up Schedule</b> – Academic progress tracker and scheduling tool.</li>
-  <li><b>Esraa Graphic</b> – Web project specialized in graphic design presentation.</li>
-</ul>
+![React](https://img.shields.io/badge/React-0A0E0C?style=for-the-badge&logo=react&logoColor=00E07A)
+![Next.js](https://img.shields.io/badge/Next.js-0A0E0C?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0A0E0C?style=for-the-badge&logo=typescript&logoColor=00E07A)
+![JavaScript](https://img.shields.io/badge/JavaScript-0A0E0C?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0A0E0C?style=for-the-badge&logo=tailwindcss&logoColor=00E07A)
+![HTML5](https://img.shields.io/badge/HTML5-0A0E0C?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0A0E0C?style=for-the-badge&logo=css3&logoColor=1572B6)
 
-<hr/>
+**Back-End & Databases**
 
-<h2 id="contact">📫 Contact Me</h2>
+![PHP](https://img.shields.io/badge/PHP-0A0E0C?style=for-the-badge&logo=php&logoColor=777BB4)
+![Laravel](https://img.shields.io/badge/Laravel-0A0E0C?style=for-the-badge&logo=laravel&logoColor=FF2D20)
+![Node.js](https://img.shields.io/badge/Node.js-0A0E0C?style=for-the-badge&logo=nodedotjs&logoColor=00E07A)
+![Express](https://img.shields.io/badge/Express-0A0E0C?style=for-the-badge&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-0A0E0C?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/MongoDB-0A0E0C?style=for-the-badge&logo=mongodb&logoColor=00E07A)
 
-<p align="left">
-  <a href="https://abrazeq-dev.vercel.app/">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="mailto:bbm771729@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Abdelrahman30612">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+**Design & Tools**
 
-<hr/>
+![Figma](https://img.shields.io/badge/Figma-0A0E0C?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Photoshop](https://img.shields.io/badge/Photoshop-0A0E0C?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF)
+![Illustrator](https://img.shields.io/badge/Illustrator-0A0E0C?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00)
+![Git](https://img.shields.io/badge/Git-0A0E0C?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0A0E0C?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-0A0E0C?style=for-the-badge&logo=vercel&logoColor=white)
 
-<p align="center">
-  <b>Bridging the gap between Front-end, Back-end, and Graphic Design. 🚀</b>
-</p>
+## GitHub Stats
 
-<a href="#top">⬆ Back to Top</a>
+<div align="center">
+
+![Abdelrahman's GitHub stats](https://github-readme-stats.vercel.app/api?username=Abdelrahman30612&show_icons=true&theme=dark&bg_color=0A0E0C&title_color=00E07A&icon_color=00E07A&text_color=F2F5F3&border_color=131A17&hide_border=false)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abdelrahman30612&layout=compact&theme=dark&bg_color=0A0E0C&title_color=00E07A&text_color=F2F5F3&border_color=131A17)
+
+</div>
+
+---
+
+<div align="center">
+
+**Building digital beyond limits.**
+
+[Portfolio](https://abdelrahman-portfolio-liard.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-%D9%90mustafa/) · Shebin El-Kom, Egypt
+
+</div>
