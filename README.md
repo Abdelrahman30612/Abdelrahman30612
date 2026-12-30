@@ -86,4 +86,5 @@
 [Portfolio](https://abdelrahman-portfolio-liard.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-%D9%90mustafa/) · Shebin El-Kom, Egypt
 
 </div>
-<!-- Maintenance: review profile links quarterly. -->
+
+<!-- Maintenance: review all profile links once every quarter and update any outdated ones. -->
