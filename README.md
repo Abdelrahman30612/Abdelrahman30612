@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E0C,55:131A17,100:00E07A&height=180&section=header&text=Abdelrahman%20Mostafa&fontSize=42&fontColor=F2F5F3&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Brand%20Identity%20%C2%B7%20UI%2FUX%20%C2%B7%20Content&descSize=15&descAlignY=58&descColor=8FF5C5" width="100%" />
+# Abdelrahman Mostafa
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=00E07A&center=true&vCenter=true&width=640&lines=I+build+complete+products%2C+end+to+end.;From+the+first+screen+to+the+dashboard+behind+it.;We+build+software.+We+tell+stories.)](https://abdelrahman-portfolio-liard.vercel.app)
+### Full-Stack Developer · Brand Identity · UI/UX · Content
+
+*I build complete products — from the first screen a client sees to the dashboard behind it.*
+
+
 
 *I build complete products — from the first screen a client sees to the dashboard behind it.*
 
@@ -29,10 +33,6 @@
 
 <div align="center">
 
-<a href="https://shifa-clinic-tau.vercel.app"><img src="https://abdelrahman-portfolio-liard.vercel.app/images/shifa-clinic.jpg" width="49%" alt="Shifa" /></a>
-<a href="https://your-entire-egypt-trip-in-one-place.vercel.app"><img src="https://abdelrahman-portfolio-liard.vercel.app/images/yourtrip.jpg" width="49%" alt="YourTrip" /></a>
-<a href="https://volt-store-ivory.vercel.app"><img src="https://abdelrahman-portfolio-liard.vercel.app/images/volt-store.jpg" width="49%" alt="Volt Store" /></a>
-<a href="https://shipping-management-system-navy.vercel.app"><img src="https://abdelrahman-portfolio-liard.vercel.app/images/shiptrack.jpg" width="49%" alt="ShipTrack" /></a>
 
 </div>
 
@@ -78,20 +78,12 @@
 ![GitHub](https://img.shields.io/badge/GitHub-0A0E0C?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-0A0E0C?style=for-the-badge&logo=vercel&logoColor=white)
 
-## GitHub Stats
 
-<div align="center">
-
-![Abdelrahman's GitHub stats](https://github-readme-stats.vercel.app/api?username=Abdelrahman30612&show_icons=true&theme=dark&bg_color=0A0E0C&title_color=00E07A&icon_color=00E07A&text_color=F2F5F3&border_color=131A17&hide_border=false)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abdelrahman30612&layout=compact&theme=dark&bg_color=0A0E0C&title_color=00E07A&text_color=F2F5F3&border_color=131A17)
-
-</div>
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E07A,55:131A17,100:0A0E0C&height=110&section=footer&text=Building%20digital%20beyond%20limits.&fontSize=20&fontColor=F2F5F3&fontAlignY=72" width="100%" />
 
 [Portfolio](https://abdelrahman-portfolio-liard.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-%D9%90mustafa/) · Shebin El-Kom, Egypt
 
