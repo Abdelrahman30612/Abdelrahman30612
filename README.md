@@ -88,3 +88,6 @@
 </div>
 
 <!-- Maintenance: review all profile links once every quarter and update any outdated ones. -->
+
+<!-- Collaboration note: thanks to Youssef Metawea (@yousefmetawea) for contributions to the YourTrip project. -->
+
