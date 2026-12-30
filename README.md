@@ -1,14 +1,16 @@
 <div align="center">
 
-# Abdelrahman Mostafa
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E0C,55:131A17,100:00E07A&height=180&section=header&text=Abdelrahman%20Mostafa&fontSize=42&fontColor=F2F5F3&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Brand%20Identity%20%C2%B7%20UI%2FUX%20%C2%B7%20Content&descSize=15&descAlignY=58&descColor=8FF5C5" width="100%" />
 
-### Full-Stack Developer · Brand Identity · UI/UX · Content
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=00E07A&center=true&vCenter=true&width=640&lines=I+build+complete+products%2C+end+to+end.;From+the+first+screen+to+the+dashboard+behind+it.;We+build+software.+We+tell+stories.)](https://abdelrahman-portfolio-liard.vercel.app)
 
 *I build complete products — from the first screen a client sees to the dashboard behind it.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-abdelrahman--portfolio-0A0E0C?style=for-the-badge&logo=vercel&logoColor=00E07A)](https://abdelrahman-portfolio-liard.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A0E0C?style=for-the-badge&logo=linkedin&logoColor=00E07A)](https://www.linkedin.com/in/abdelrahman-%D9%90mustafa/)
 [![Profile views](https://komarev.com/ghpvc/?username=Abdelrahman30612&label=Profile%20views&color=00E07A&style=flat)](https://github.com/Abdelrahman30612)
+
+**10+ projects** · **4 live platforms** · **6+ client sites** · **2+ years building**
 
 </div>
 
@@ -23,7 +25,17 @@
 - 🏆 Campus Director for **EF Hult Prize — EELU**, founder of the EELU Menoufia Student Branch, and Microsoft Learn Student Ambassadors Alpha.
 - 📚 Trained in front-end development with **Meta**, PHP web development at **ITI**, and full-stack PHP at **NTI × Creativa**.
 
-## Featured Work
+## Featured Projects
+
+<div align="center">
+
+<a href="https://shifa-clinic-tau.vercel.app"><img src="https://abdelrahman-portfolio-liard.vercel.app/images/shifa-clinic.jpg" width="49%" alt="Shifa" /></a>
+<a href="https://your-entire-egypt-trip-in-one-place.vercel.app"><img src="https://abdelrahman-portfolio-liard.vercel.app/images/yourtrip.jpg" width="49%" alt="YourTrip" /></a>
+<a href="https://volt-store-ivory.vercel.app"><img src="https://abdelrahman-portfolio-liard.vercel.app/images/volt-store.jpg" width="49%" alt="Volt Store" /></a>
+<a href="https://shipping-management-system-navy.vercel.app"><img src="https://abdelrahman-portfolio-liard.vercel.app/images/shiptrack.jpg" width="49%" alt="ShipTrack" /></a>
+
+</div>
+
 
 | Project | What it is | Live | Code |
 |---|---|---|---|
@@ -31,7 +43,10 @@
 | **YourTrip** | Smart travel platform for Cairo, Giza & Egypt — trip planner, interactive maps, Arabic/English RTL | [Live](https://your-entire-egypt-trip-in-one-place.vercel.app) | [Repo](https://github.com/Abdelrahman30612/Your-Entire-Egypt-Trip-in-One-Place.) |
 | **Volt Store** | Complete e-commerce store — catalog, cart, coupons, checkout, customer accounts & admin dashboard | [Live](https://volt-store-ivory.vercel.app) | [Repo](https://github.com/Abdelrahman30612/volt-store) |
 | **ShipTrack** | Shipping management system — dashboard, charts, alerts, CSV export, printable labels & tracking page | [Live](https://shipping-management-system-navy.vercel.app) | [Repo](https://github.com/Abdelrahman30612/shipping-management-system) |
-| **Portfolio** | My personal portfolio with a private admin dashboard, EN/AR toggle & hardened security | [Live](https://abdelrahman-portfolio-liard.vercel.app) | [Repo](https://github.com/Abdelrahman30612/abdelrahman-portfolio) |
+| **Vision Cinema** | Cinema browsing & ticket booking | [Live](https://cenima-booking.vercel.app) | [Repo](https://github.com/Abdelrahman30612/cenima-booking) |
+| **Monufia Volunteer** | Volunteering platform for Monufia | [Live](https://meofuia-voull.vercel.app) | [Repo](https://github.com/Abdelrahman30612/monufia-volunteer) |
+| **UCCD Portal** | Workshop registration portal | [Live](https://apply-uccd.vercel.app) | — |
+| **EELU All-in-One** | Student resources platform | — | [Repo](https://github.com/Abdelrahman30612/EELU_all_in_one) |
 
 ## Tech Stack
 
@@ -76,7 +91,7 @@
 
 <div align="center">
 
-**Building digital beyond limits.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E07A,55:131A17,100:0A0E0C&height=110&section=footer&text=Building%20digital%20beyond%20limits.&fontSize=20&fontColor=F2F5F3&fontAlignY=72" width="100%" />
 
 [Portfolio](https://abdelrahman-portfolio-liard.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-%D9%90mustafa/) · Shebin El-Kom, Egypt
 
