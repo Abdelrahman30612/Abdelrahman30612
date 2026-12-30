@@ -1,10 +1,8 @@
 <div align="center">
 
-# Abdelrahman Mostafa
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E0C,55:131A17,100:00E07A&height=180&section=header&text=Abdelrahman%20Mostafa&fontSize=42&fontColor=F2F5F3&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Brand%20Identity%20%C2%B7%20UI%2FUX%20%C2%B7%20Content&descSize=15&descAlignY=58&descColor=8FF5C5" width="100%" />
 
-### Full-Stack Developer · Brand Identity · UI/UX · Content
-
-*I build complete products — from the first screen a client sees to the dashboard behind it.*
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=00E07A&center=true&vCenter=true&width=640&lines=I+build+complete+products%2C+end+to+end.;From+the+first+screen+to+the+dashboard+behind+it.;We+build+software.+We+tell+stories.)](https://abdelrahman-portfolio-liard.vercel.app)
 
 
 
