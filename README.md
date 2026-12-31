@@ -2,13 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E0C,55:131A17,100:00E07A&height=180&section=header&text=Abdelrahman%20Mostafa&fontSize=42&fontColor=F2F5F3&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Brand%20Identity%20%C2%B7%20UI%2FUX%20%C2%B7%20Content&descSize=15&descAlignY=58&descColor=8FF5C5" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=00E07A&center=true&vCenter=true&width=640&lines=I+build+complete+products%2C+end+to+end.;From+the+first+screen+to+the+dashboard+behind+it.;We+build+software.+We+tell+stories.)](https://abdelrahman-portfolio-liard.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=00E07A&center=true&vCenter=true&width=640&lines=I+build+complete+products%2C+end+to+end.;From+the+first+screen+to+the+dashboard+behind+it.;We+build+software.+We+tell+stories.)](https://abdelrahman-dev.me)
 
 
 
 *I build complete products — from the first screen a client sees to the dashboard behind it.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abdelrahman--portfolio-0A0E0C?style=for-the-badge&logo=vercel&logoColor=00E07A)](https://abdelrahman-portfolio-liard.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdelrahman--portfolio-0A0E0C?style=for-the-badge&logo=vercel&logoColor=00E07A)](https://abdelrahman-dev.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A0E0C?style=for-the-badge&logo=linkedin&logoColor=00E07A)](https://www.linkedin.com/in/abdelrahman-%D9%90mustafa/)
 [![Profile views](https://komarev.com/ghpvc/?username=Abdelrahman30612&label=Profile%20views&color=00E07A&style=flat)](https://github.com/Abdelrahman30612)
 
@@ -83,7 +83,7 @@
 <div align="center">
 
 
-[Portfolio](https://abdelrahman-portfolio-liard.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-%D9%90mustafa/) · Shebin El-Kom, Egypt
+[Portfolio](https://abdelrahman-dev.me) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-%D9%90mustafa/) · Shebin El-Kom, Egypt
 
 </div>
 
